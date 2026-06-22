@@ -1,0 +1,5 @@
+{
+  "name": "Image Message Exchange",
+  "description": "A simple, privacy-focused tool to hide and read messages within PNG images, directly in your browser.",
+  "requestFramePermissions": []
+}
